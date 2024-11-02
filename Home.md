@@ -1,6 +1,6 @@
 Angular Interview Questions 
 
-# Pipes in angular 
+# 1. Pipes in angular 
 
 It transforms the data. It takes the input and gives us the output.
 A) Pure Pipe, B) Impure Pipe
@@ -10,7 +10,7 @@ Pure pipes are only executed when the input value changes, while impure pipes ar
 2. Asyn Pipe
 The async pipe is a pipe that essentially does these three tasks: It subscribes to an observable or a promise and returns the last emitted value. Whenever a new value is emitted, it marks the component to be checked. That means Angular will run the Change Detector for that component in the next cycle.
 
-# Directives in angular
+# 2. Directives in angular
 
 Directives are defined as classes that can add new behavior to the elements in the template or modify existing behavior. The purpose of Directives in Angular is to maneuver the DOM, be it by adding new elements to DOM or removing elements and even changing the appearance of the DOM elements.
 
@@ -23,13 +23,13 @@ https://pusher.com/tutorials/lifecycle-hooks-angular/#ngonchanges
 
 
 
-# forEach() Method:
+# 3. forEach() Method:
 
 purpose: forEach() is used for iterating over each element of an array and performing a specified operation or side effect (such as printing or modifying the elements) for each item in the array.
 
 Return Value:forEach() does not return a new array. It returns undefined. It is primarily used for its side effects, like updating variables outside the loop or making changes to the array elements in place.
 
-# map() Method:
+# 4. map() Method:
 
 Purpose: map() is used for creating a new array by applying a function to each element in the original array. It transforms the elements of the array and returns a new array with the transformed values.
 
@@ -37,28 +37,28 @@ Return Value: map() returns a new array containing the results of applying the s
 
 map returns an array with the same length, filter as the name implies, it returns an array with less items than the original array. reduce returns a single value (or object) find returns the first items in an array that satisfies a condition.
 
-# Deep Copy and Shallow Copy
+# 5. Deep Copy and Shallow Copy
 
 A deep copy means that all of the values of the new variable are copied and disconnected from the original variable.
 
 A shallow copy means that certain (sub-) values are still connected to the original variable. To really understand copying, you have to get into how JavaScript stores values.
 
-# What is the temporal zone
+# 6. What is the temporal zone
 
 Temporal Dead Zone is the period of time during which the let and constant declarations cannot be accessed. Temporal Dead Zone starts when the code execution enters the block which contains the let or const declaration and continues until the declaration has executed.
 
-9. What is the difference between local session and session storage in JavaScript?
+# 7. What is the difference between local session and session storage in JavaScript?
 
 Session Storage is similar to localStorage; the difference is that while data in localStorage doesn't expire, data in sessionStorage is cleared when the page session ends. Whenever a document is loaded in a particular tab in the browser, a unique page session gets created and assigned to that particular tab.
 
-10. debounce vs throttle rxjs
+# 8. debounce vs throttle rxjs
 
 Debouncing is a technique used to ensure that a function is not called repeatedly in a short period, typically by delaying its invocation until after a certain time has elapsed since the last invocation.
 
 Throttling is a technique used to limit the rate at which a function is called, typically by ensuring that it is called at most once per specified interval, regardless of how many times it is invoked.
 
 
-11. Slice vs Splice
+# 9. Slice vs Splice
 
 Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
 
