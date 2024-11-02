@@ -62,14 +62,14 @@ Throttling is a technique used to limit the rate at which a function is called, 
 
 Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
 
-12. Which will execute first in event loop settimeout or promise will in javascript
+# 10. Which will execute first in event loop settimeout or promise will in javascript
 
 Promises have a higher priority in the event loop queue compared to setTimeout callbacks. In other words, if a promise and a setTimeout callback are both scheduled at the same time, the promise will always execute first.
 
-13. Sharing data between sibling components:
+# 11. Sharing data between sibling components:
 Sharing data between siblings can be done by using points 1 and 2. First share data between the child to parent using output decorator and EventEmitter. Once received data in the parent component share it with another child component using Input decorator. So siblings can talk to each other via parent components
 
-14. There are 5 different ways to implement data communication in angular 
+# 12. There are 5 different ways to implement data communication in angular 
 
 Parent to child component using @Input() decorator
 Child to the parent component using               @Output() decorator
@@ -77,7 +77,7 @@ Sharing data between sibling.  components using both @Input() & @Output() decor
 Sharing data using ViewChild() decorator
 Sharing data between not related components using Shared Service
 
-15.  What is the benefit of subject in angular and type of it?
+# 13. What is the benefit of subject in angular and type of it?
 
 The Subjects are special observable which acts as both observer & observable. They allow us to emit new values to the observable stream using the next method. All the subscribers, who subscribe to the subject will receive the same instance of the subject & hence the same values
 
@@ -86,7 +86,7 @@ The Subjects are special observable which acts as both observer & observable. Th
 3. AsyncSubject Emits latest values to subscribers on completion of the async task
 4. ReplaySubject replays a specified number of last values to new subscribers
 
-16. What is the guard in angular?
+# 14. What is the guard in angular?
 Here are some types of Angular
 guards:
 CanActivate,
@@ -100,18 +100,8 @@ CanDeactivate: This guard is used to determine if a user can deactivate a route.
 
 CanLoad: This guard is used to determine if a module can be loaded.
 
-17.Directives in angular
 
-Directives are defined as classes that can add new behavior to the elements in the template or modify existing behavior. The purpose of Directives in Angular is to maneuver the DOM, be it by adding new elements to DOM or removing elements and even changing the appearance of the DOM elements.
-Component directive
-Structural directives(ngif, ngswitch, ngFor)
-Attribute directive (ngStyle, ngClass, ngModel)
-
-There are four types of decorators in Angular:
-@component, input, output, inject.
-
-
-18. For in and for of
+# 15. For in and for of
 The main difference between them is in what they iterate over. The for...in statement iterates over the enumerable string properties of an object, while the for... of statement iterates over values that the iterable object defines to be iterated over
 
 19. Promise
@@ -123,7 +113,7 @@ Pending: The promise is still in progress.
 Fulfilled: The promise has completed successfully and has a value.
 Rejected: The promise has failed and has an error.
 
-20. JSON and JSON Stringify 
+# 16. JSON and JSON Stringify 
 JSON.parse()
 JSON.parse() takes a JSON string and transforms it into a JavaScript object.
 let userStr ='{"name":"Sammy","email","plan":"Pro"}';
@@ -134,7 +124,7 @@ JSON.stringify() takes a JavaScript object and transforms it into a JSON string
 
 
 
-21. Reactive Form and  template driven from 
+# 17. Reactive Form and  template driven from 
 
 Template-Driven Forms rely on Angular directives within the HTML template, offering simplicity for small-scale applications. On the other hand, Reactive Forms provide a programmatic approach, empowering developers with dynamic control over complex forms in Angular applications.
 
