@@ -1,6 +1,6 @@
 Angular Interview Questions 
 
-### 1. Pipes in angular 
+### 1. Pipes in angular https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box
 
 It transforms the data. It takes the input and gives us the output.
 A) Pure Pipe, B) Impure Pipe
