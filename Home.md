@@ -21,7 +21,15 @@ Directives are defined as classes that can add new behavior to the elements in t
 22. Angular Life cycle hooks 
 https://pusher.com/tutorials/lifecycle-hooks-angular/#ngonchanges
 
+### 2.1 Decorators [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
+Decorators are a TypeScript feature that allows us to add metadata to classes, properties, and methods. Angular makes extensive use of decorators to define components, services, directives, pipes, and modules.
+Here are some of the most commonly used decorators in Angular:
+@Component(): - This decorator defines a class as an Angular component.
+@Injectable(): - This decorator defines a class as an Angular service.
+@Directive(): - This decorator defines a class as an Angular directive.
+@Pipe(): - This decorator defines a class as an Angular pipe.
+@NgModule(): - This decorator defines a class as an Angular module.
 
 ### 3. forEach() Method:  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
