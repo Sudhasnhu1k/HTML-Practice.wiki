@@ -1,6 +1,6 @@
 Angular Interview Questions 
 
-### 1. Pipes in angular https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box
+### 1. Pipes in angular [Jump to table ]
 
 It transforms the data. It takes the input and gives us the output.
 A) Pure Pipe, B) Impure Pipe
@@ -10,7 +10,7 @@ Pure pipes are only executed when the input value changes, while impure pipes ar
 2. Asyn Pipe
 The async pipe is a pipe that essentially does these three tasks: It subscribes to an observable or a promise and returns the last emitted value. Whenever a new value is emitted, it marks the component to be checked. That means Angular will run the Change Detector for that component in the next cycle.
 
-###  2. Directives in angular
+###  2. Directives in angular[Jump](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Directives are defined as classes that can add new behavior to the elements in the template or modify existing behavior. The purpose of Directives in Angular is to maneuver the DOM, be it by adding new elements to DOM or removing elements and even changing the appearance of the DOM elements.
 
