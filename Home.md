@@ -21,11 +21,12 @@ Directives are defined as classes that can add new behavior to the elements in t
 22. Angular Life cycle hooks 
 https://pusher.com/tutorials/lifecycle-hooks-angular/#ngonchanges
 
-### 2.1 Decorators [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 2.1 Decorators  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Decorators are a TypeScript feature that allows us to add metadata to classes, properties, and methods. Angular makes extensive use of decorators to define components, services, directives, pipes, and modules.
 Here are some of the most commonly used decorators in Angular:
 @Component(): - This decorator defines a class as an Angular component.
+
 @Injectable(): - This decorator defines a class as an Angular service.
 @Directive(): - This decorator defines a class as an Angular directive.
 @Pipe(): - This decorator defines a class as an Angular pipe.
@@ -80,10 +81,10 @@ Sharing data between siblings can be done by using points 1 and 2. First share d
 
 ### 12. There are 5 different ways to implement data communication in angular 
 [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-Parent to child component using @Input() decorator
-Child to the parent component using               @Output() decorator
+Parent to child component using - @Input() decorator
+Child to the parent component using  - @Output() decorator
 Sharing data between sibling.  components using both @Input() & @Output() decorators
-Sharing data using ViewChild() decorator
+Sharing data using ViewChild() - decorator
 Sharing data between not related components using Shared Service
 
 ### 13. What is the benefit of subject in angular and type of it?
@@ -97,6 +98,7 @@ The Subjects are special observable which acts as both observer & observable. Th
 4. ReplaySubject replays a specified number of last values to new subscribers
 
 ### 14. What is the guard in angular?  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
 Here are some types of Angular
 guards:
 CanActivate,
@@ -112,6 +114,7 @@ CanLoad: This guard is used to determine if a module can be loaded.
 
 
 ### 15. For in and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
 The main difference between them is in what they iterate over. The for...in statement iterates over the enumerable string properties of an object, while the for... of statement iterates over values that the iterable object defines to be iterated over
 
 ###19. Promise. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
@@ -138,6 +141,7 @@ JSON.stringify() takes a JavaScript object and transforms it into a JSON string
 
 ###`` 17. Reactive Form and  template driven from 
 [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
 Template-Driven Forms rely on Angular directives within the HTML template, offering simplicity for small-scale applications. On the other hand, Reactive Forms provide a programmatic approach, empowering developers with dynamic control over complex forms in Angular applications.
 
 
