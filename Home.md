@@ -18,9 +18,6 @@ Directives are defined as classes that can add new behavior to the elements in t
 #### Structural directives(ngif, ngswitch, ngFor)
 #### Attribute directive (ngStyle, ngClass, ngModel)
 
-22. Angular Life cycle hooks 
-https://pusher.com/tutorials/lifecycle-hooks-angular/#ngonchanges
-
 ### 2.1 Decorators  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Decorators are a TypeScript feature that allows us to add metadata to classes, properties, and methods. Angular makes extensive use of decorators to define components, services, directives, pipes, and modules.
@@ -46,36 +43,36 @@ Return Value: map() returns a new array containing the results of applying the s
 
 map returns an array with the same length, filter as the name implies, it returns an array with less items than the original array. reduce returns a single value (or object) find returns the first items in an array that satisfies a condition.
 
-### 5. Deep Copy and Shallow Copy [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 5. **Deep Copy and Shallow Copy** [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 A deep copy means that all of the values of the new variable are copied and disconnected from the original variable.
 
 A shallow copy means that certain (sub-) values are still connected to the original variable. To really understand copying, you have to get into how JavaScript stores values.
 
-### 6. What is the temporal zone [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 6. **Temporal zone **[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Temporal Dead Zone is the period of time during which the let and constant declarations cannot be accessed. Temporal Dead Zone starts when the code execution enters the block which contains the let or const declaration and continues until the declaration has executed.
 
-### 7. What is the difference between local session and session storage in JavaScript?   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 7. **local session and session storage** in JavaScript?   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Session Storage is similar to localStorage; the difference is that while data in localStorage doesn't expire, data in sessionStorage is cleared when the page session ends. Whenever a document is loaded in a particular tab in the browser, a unique page session gets created and assigned to that particular tab.
 
-### 8. debounce vs throttle rxjs. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 8. **debounce vs throttle rxjs**. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Debouncing is a technique used to ensure that a function is not called repeatedly in a short period, typically by delaying its invocation until after a certain time has elapsed since the last invocation.
 
 Throttling is a technique used to limit the rate at which a function is called, typically by ensuring that it is called at most once per specified interval, regardless of how many times it is invoked.
 
 
-### 9. Slice vs Splice. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 9. **Slice vs Splice.** [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
 
-### 10. Which will execute first in event loop settimeout or promise will in javascript. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 10. loop **settimeout** or promise will in **javascript**. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Promises have a higher priority in the event loop queue compared to setTimeout callbacks. In other words, if a promise and a setTimeout callback are both scheduled at the same time, the promise will always execute first.
 
-### 11. Sharing data between sibling components:   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 11. Sharing data between **sibling components**:   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Sharing data between siblings can be done by using points 1 and 2. First share data between the child to parent using output decorator and EventEmitter. Once received data in the parent component share it with another child component using Input decorator. So siblings can talk to each other via parent components
 
@@ -84,10 +81,11 @@ Sharing data between siblings can be done by using points 1 and 2. First share d
 Parent to child component using - @Input() decorator
 Child to the parent component using  - @Output() decorator
 Sharing data between sibling.  components using both @Input() & @Output() decorators
+
 Sharing data using ViewChild() - decorator
 Sharing data between not related components using Shared Service
 
-### 13. What is the benefit of subject in angular and type of it?
+### 13. **subject** in angular and type of it?
 [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 The Subjects are special observable which acts as both observer & observable. They allow us to emit new values to the observable stream using the next method. All the subscribers, who subscribe to the subject will receive the same instance of the subject & hence the same values
@@ -97,7 +95,7 @@ The Subjects are special observable which acts as both observer & observable. Th
 3. AsyncSubject Emits latest values to subscribers on completion of the async task
 4. ReplaySubject replays a specified number of last values to new subscribers
 
-### 14. What is the guard in angular?  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 14. **guard** in angular?  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Here are some types of Angular
 guards:
@@ -113,20 +111,11 @@ CanDeactivate: This guard is used to determine if a user can deactivate a route.
 CanLoad: This guard is used to determine if a module can be loaded.
 
 
-### 15. For in and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 15. **For in** and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 The main difference between them is in what they iterate over. The for...in statement iterates over the enumerable string properties of an object, while the for... of statement iterates over values that the iterable object defines to be iterated over
 
-###19. Promise. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-
-In JavaScript, a promise is an object that represents the eventual completion (or failure) of an asynchronous operation. Promises are used to handle asynchronous operations in a clean and concise way.
-A promise can be in one of three states:
-
-Pending: The promise is still in progress.
-Fulfilled: The promise has completed successfully and has a value.
-Rejected: The promise has failed and has an error.
-
-### 16. JSON and JSON Stringify 
+### 16.** JSON and JSON Stringify** 
 JSON.parse() [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 
@@ -139,10 +128,36 @@ JSON.stringify() takes a JavaScript object and transforms it into a JSON string
 
 
 
-###`` 17. Reactive Form and  template driven from 
+### 17. **Reactive Form and  template driven from **
 [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Template-Driven Forms rely on Angular directives within the HTML template, offering simplicity for small-scale applications. On the other hand, Reactive Forms provide a programmatic approach, empowering developers with dynamic control over complex forms in Angular applications.
 
+### 18. **Singleton classes**? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
+Singleton classes are classes that have only one instance across the application lifecycle. In Angular, services are singleton by default when provided in the root injector.
 
+### How will you call **multiple APIs simultaneously**, and how will you configure them?
+[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+Using forkJoin from RxJS, you can call multiple APIs and wait for all of them to complete.
+
+Example:
+
+import { forkJoin } from 'rxjs';
+import { HttpClient } from '@angular/common/http';
+
+export class AppComponent {
+  constructor(private http: HttpClient) {}
+
+  fetchData() {
+    const api1 = this.http.get('https://api.example.com/data1');
+    const api2 = this.http.get('https://api.example.com/data2');
+
+    forkJoin([api1, api2]).subscribe(([data1, data2]) => {
+      console.log('Data from API 1:', data1);
+      console.log('Data from API 2:', data2);
+    });
+  }
+}
+
+### 
