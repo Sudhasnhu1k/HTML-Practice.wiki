@@ -49,15 +49,15 @@ A deep copy means that all of the values of the new variable are copied and disc
 
 A shallow copy means that certain (sub-) values are still connected to the original variable. To really understand copying, you have to get into how JavaScript stores values.
 
-### 6. **Temporal zone **[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 6. Temporal zone[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Temporal Dead Zone is the period of time during which the let and constant declarations cannot be accessed. Temporal Dead Zone starts when the code execution enters the block which contains the let or const declaration and continues until the declaration has executed.
 
-### 7. **local session and session storage** in JavaScript?   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 7. Local session and session storage in JavaScript?   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Session Storage is similar to localStorage; the difference is that while data in localStorage doesn't expire, data in sessionStorage is cleared when the page session ends. Whenever a document is loaded in a particular tab in the browser, a unique page session gets created and assigned to that particular tab.
 
-### 8. **debounce vs throttle rxjs**. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 8. Debounce vs throttle rxjs. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Debouncing is a technique used to ensure that a function is not called repeatedly in a short period, typically by delaying its invocation until after a certain time has elapsed since the last invocation.
 
@@ -68,7 +68,7 @@ Throttling is a technique used to limit the rate at which a function is called, 
 
 Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
 
-### 10. loop **settimeout** or promise will in **javascript**. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 10. Settimeout or promise will in javascript. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Promises have a higher priority in the event loop queue compared to setTimeout callbacks. In other words, if a promise and a setTimeout callback are both scheduled at the same time, the promise will always execute first.
 
@@ -85,8 +85,7 @@ Sharing data between sibling.  components using both @Input() & @Output() decor
 Sharing data using ViewChild() - decorator
 Sharing data between not related components using Shared Service
 
-### 13. **subject** in angular and type of it?
-[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 13. Subject in angular and type of it? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 The Subjects are special observable which acts as both observer & observable. They allow us to emit new values to the observable stream using the next method. All the subscribers, who subscribe to the subject will receive the same instance of the subject & hence the same values
 
@@ -95,7 +94,7 @@ The Subjects are special observable which acts as both observer & observable. Th
 3. AsyncSubject Emits latest values to subscribers on completion of the async task
 4. ReplaySubject replays a specified number of last values to new subscribers
 
-### 14. **guard** in angular?  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 14. Guard in angular?  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Here are some types of Angular
 guards:
@@ -128,8 +127,7 @@ JSON.stringify() takes a JavaScript object and transforms it into a JSON string
 
 
 
-### 17. **Reactive Form and  template driven from **
-[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 17. Reactive Form and  template driven from [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Template-Driven Forms rely on Angular directives within the HTML template, offering simplicity for small-scale applications. On the other hand, Reactive Forms provide a programmatic approach, empowering developers with dynamic control over complex forms in Angular applications.
 
@@ -137,8 +135,7 @@ Template-Driven Forms rely on Angular directives within the HTML template, offer
 
 Singleton classes are classes that have only one instance across the application lifecycle. In Angular, services are singleton by default when provided in the root injector.
 
-### How will you call **multiple APIs simultaneously**, and how will you configure them?
-[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### Multiple APIs simultaneously, and how will you configure them? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 Using forkJoin from RxJS, you can call multiple APIs and wait for all of them to complete.
 
 Example:
@@ -160,4 +157,20 @@ export class AppComponent {
   }
 }
 
-### 
+### 19. API Call one after another- RxJS Operators[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
+
+switchMap:
+
+Cancels the previous API call if a new one is triggered.
+Use when you only care about the latest API request.
+
+mergeMap:
+
+Allows multiple API calls to run concurrently.
+Use when you need results from all API calls, even if they overlap.
+
+concatMap:
+
+Executes API calls sequentially, waiting for the previous one to complete before starting the next.
+Use when strict sequential execution is required.
