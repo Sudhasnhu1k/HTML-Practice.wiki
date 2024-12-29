@@ -1,4 +1,4 @@
-## Unique Array
+## 1. Unique Array
 
 ### Unique Array Using Set Method 
 const array = [1,1,2,3,4,4,5];
