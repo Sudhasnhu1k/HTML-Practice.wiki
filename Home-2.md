@@ -52,5 +52,12 @@ const array = "ABCDEF";
 
 `console.log(newArray); // [1, 3, 6, 15, 27]`
 
-### 4. Reverse String
+### 4. Reverse String [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 ![reverse_str](https://github.com/user-attachments/assets/49df0dd2-a959-4883-833e-19d56adf0180)
+
+### 5. Count Vowels and Print [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
+![Vowels count](https://github.com/user-attachments/assets/1208bf1b-447f-4567-855e-ebdd467c28a5)
+
+### 6. Age & Name from object [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
+![Age and name from object](https://github.com/user-attachments/assets/87d2fc39-f880-4cc2-b3f9-3dd21e1604b0)
+
