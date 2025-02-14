@@ -9,6 +9,9 @@
 1. new Set(array) creates a new Set from the array, which automatically removes duplicates.
 2. [...new Set(array)] converts the Set back into an array using the spread operator (...).
 
+![deblicate](https://github.com/user-attachments/assets/f159ea2c-e72e-4434-9d37-47fef08a10c3)
+
+
 * Using filter() and indexOf():
 
 `const array = [1, 1, 2, 3, 4, 4, 5]; or const array = [1, b, 2, b, 4, 4, 5];`
