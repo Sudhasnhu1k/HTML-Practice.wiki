@@ -61,3 +61,6 @@ const array = "ABCDEF";
 ### 6. Age & Name from object [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 ![Age and name from object](https://github.com/user-attachments/assets/87d2fc39-f880-4cc2-b3f9-3dd21e1604b0)
 
+### 7. SorByName [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
+
+![sortByName](https://github.com/user-attachments/assets/a79aaef7-4658-4877-afc3-7c036ff037b4)
