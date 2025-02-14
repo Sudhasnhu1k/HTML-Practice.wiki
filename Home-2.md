@@ -1,4 +1,4 @@
-## 1. Unique Array
+### 1. Unique Array [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 
 * Unique Array Using Set Method
 `const array = [1,1,2,3,4,4,5];`
@@ -32,7 +32,7 @@ Explanation:
 `}`
 `console.log(uniqArray);   // Outputs the unique array`
 
-## 2. Reverse The String "ABCDE"
+### 2. Reverse The String "ABCDE" [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 
 const array = "ABCDEF";
 
@@ -43,3 +43,14 @@ const array = "ABCDEF";
   `reversed += array[i];`
 `}`
 `console.log(reversed);`
+
+### 3. Using Map update the newArray with the last array [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
+
+`const array = [1, 2, 3, 9, 12];`
+`let totalSum = 0;`
+`const newArray = array.map(num => totalSum += num);`
+
+`console.log(newArray); // [1, 3, 6, 15, 27]`
+
+### 4. Reverse String
+![reverse_str](https://github.com/user-attachments/assets/49df0dd2-a959-4883-833e-19d56adf0180)
