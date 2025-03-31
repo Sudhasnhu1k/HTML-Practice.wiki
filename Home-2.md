@@ -67,3 +67,8 @@ const array = "ABCDEF";
 ### 7. SorByName [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 
 ![sortByName](https://github.com/user-attachments/assets/a79aaef7-4658-4877-afc3-7c036ff037b4)
+
+### 8. Nested array to normal array [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
+
+![image](https://github.com/user-attachments/assets/ac26a75f-b4dd-4f51-b237-88cb5caa1b4a)
+
