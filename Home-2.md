@@ -35,6 +35,9 @@ Explanation:
 `}`
 `console.log(uniqArray);   // Outputs the unique array`
 
+![1000126709](https://github.com/user-attachments/assets/2795fe49-e397-433f-9160-87b7a75e8725)
+
+
 ### 2. Reverse The String "ABCDE" [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 
 const array = "ABCDEF";
@@ -67,6 +70,11 @@ const array = "ABCDEF";
 ### 7. SorByName [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 
 ![sortByName](https://github.com/user-attachments/assets/a79aaef7-4658-4877-afc3-7c036ff037b4)
+
+### Word Count
+![1000126708](https://github.com/user-attachments/assets/1c9f24e8-a2b9-489f-8305-b754d0087646)
+
+
 
 ### 8. Nested array to normal array [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 
