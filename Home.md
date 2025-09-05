@@ -67,6 +67,9 @@ Throttling is a technique used to limit the rate at which a function is called, 
 ### 9. **Slice vs Splice.** [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
+<img width="1030" height="852" alt="image" src="https://github.com/user-attachments/assets/0de13e32-6c49-4728-9283-dbe216fd475e" />
+<img width="984" height="928" alt="image" src="https://github.com/user-attachments/assets/e5eeebe0-5687-430b-9e71-f3c44ebe5321" />
+
 
 ### 10. Settimeout or promise will in javascript. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
@@ -103,11 +106,16 @@ CanActivateChild,
 CanLoad, CanDeactivate
 Resolve
 
-CanActivate: This guard is used to determine if a user can activate a route.
+<html>
+<body>
+<!--StartFragment-->
+CanActivate | Check before navigating to a route.
+-- | --
 
-CanDeactivate: This guard is used to determine if a user can deactivate a route.
 
-CanLoad: This guard is used to determine if a module can be loaded.
+<!--EndFragment-->
+</body>
+</html>
 
 
 ### 15. **For in** and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
