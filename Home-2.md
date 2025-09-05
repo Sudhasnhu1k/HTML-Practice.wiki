@@ -71,12 +71,12 @@ const array = "ABCDEF";
 
 ![sortByName](https://github.com/user-attachments/assets/a79aaef7-4658-4877-afc3-7c036ff037b4)
 
-### Word Count
+### 8. Word Count [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 ![1000126708](https://github.com/user-attachments/assets/1c9f24e8-a2b9-489f-8305-b754d0087646)
 
 
 
-### 8. Nested array to normal array [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
+### 9. Nested array to normal array [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 
 <img width="1550" height="718" alt="image" src="https://github.com/user-attachments/assets/db42c07b-dad3-4cc5-8889-4028bd1e014d" />
 <img width="1620" height="1050" alt="image" src="https://github.com/user-attachments/assets/bc9ed8c9-3ad3-4b46-834b-bb9be07343f2" />
