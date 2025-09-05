@@ -60,8 +60,13 @@ Session Storage is similar to localStorage; the difference is that while data in
 ### 8. Debounce vs throttle rxjs. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Debouncing is a technique used to ensure that a function is not called repeatedly in a short period, typically by delaying its invocation until after a certain time has elapsed since the last invocation.
+<img width="1568" height="966" alt="image" src="https://github.com/user-attachments/assets/535c8db3-0617-4f2c-8cdf-8ed17e69199e" />
+
 
 Throttling is a technique used to limit the rate at which a function is called, typically by ensuring that it is called at most once per specified interval, regardless of how many times it is invoked.
+<img width="1420" height="212" alt="image" src="https://github.com/user-attachments/assets/68613561-d6e2-4cd5-afe6-b4a737e10ecd" />
+<img width="1576" height="1112" alt="image" src="https://github.com/user-attachments/assets/8b4f21b5-b114-4b95-81a9-b194e919113d" />
+
 
 
 ### 9. **Slice vs Splice.** [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
