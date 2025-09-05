@@ -70,5 +70,7 @@ const array = "ABCDEF";
 
 ### 8. Nested array to normal array [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 
-![image](https://github.com/user-attachments/assets/ac26a75f-b4dd-4f51-b237-88cb5caa1b4a)
+<img width="1550" height="718" alt="image" src="https://github.com/user-attachments/assets/db42c07b-dad3-4cc5-8889-4028bd1e014d" />
+<img width="1620" height="1050" alt="image" src="https://github.com/user-attachments/assets/bc9ed8c9-3ad3-4b46-834b-bb9be07343f2" />
+
 
