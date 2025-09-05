@@ -72,8 +72,9 @@ Throttling is a technique used to limit the rate at which a function is called, 
 ### 9. **Slice vs Splice.** [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
-<img width="1030" height="852" alt="image" src="https://github.com/user-attachments/assets/0de13e32-6c49-4728-9283-dbe216fd475e" />
-<img width="984" height="928" alt="image" src="https://github.com/user-attachments/assets/e5eeebe0-5687-430b-9e71-f3c44ebe5321" />
+<img width="1094" height="750" alt="image" src="https://github.com/user-attachments/assets/634a2f56-6d6d-4b9a-8887-a9a51d92dd70" />
+<img width="1218" height="794" alt="image" src="https://github.com/user-attachments/assets/9ec77612-6a54-4d11-9510-66779eeea351" />
+
 
 
 ### 10. Settimeout or promise will in javascript. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
@@ -97,32 +98,26 @@ Sharing data between not related components using Shared Service
 
 The Subjects are special observable which acts as both observer & observable. They allow us to emit new values to the observable stream using the next method. All the subscribers, who subscribe to the subject will receive the same instance of the subject & hence the same values
 
-1.Subject No initial value or replay available
-2. BehaviouralSubject requires an initial value and emits current values to new subscribers
-3. AsyncSubject Emits latest values to subscribers on completion of the async task
-4. ReplaySubject replays a specified number of last values to new subscribers
+*  Subject - No initial value or replay available
+*  BehaviouralSubject - requires an initial value and emits current values to new subscribers
+*  AsyncSubject Emits - latest values to subscribers on completion of the async task
+*  ReplaySubject - replays a specified number of last values to new subscribers
 
 ### 14. Guard in angular?  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Here are some types of Angular
 guards:
-CanActivate,
-CanActivateChild,
-CanLoad, CanDeactivate
-Resolve
 
+* CanActivate - Check before navigating to a route.
+* CanActivateChild - Check before navigating to child routes.
+* CanDeactivate - Prevent leaving a route (e.g., unsaved changes).
+* CanLoad - Prevent loading lazy-loaded modules if user not authorized.
+* Resolve - Fetch data before route is activated.
 
-CanActivate - Check before navigating to a route.
-CanActivateChild - Check before navigating to child routes.
-CanDeactivate - Prevent leaving a route (e.g., unsaved changes).
-CanLoad - Prevent loading lazy-loaded modules if user not authorized.
-Resolve - Fetch data before route is activated.
-
-###
 ### 15. **For in** and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 The main difference between them is in what they iterate over. The for...in statement iterates over the enumerable string properties of an object, while the for... of statement iterates over values that the iterable object defines to be iterated over
-###
+
 ### 16.** JSON and JSON Stringify** 
 JSON.parse() [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
@@ -135,7 +130,7 @@ console.log(userObj);
 JSON.stringify() takes a JavaScript object and transforms it into a JSON string
 
 
-###
+
 ### 17. Reactive Form and  template driven from [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Template-Driven Forms rely on Angular directives within the HTML template, offering simplicity for small-scale applications. On the other hand, Reactive Forms provide a programmatic approach, empowering developers with dynamic control over complex forms in Angular applications.
@@ -144,7 +139,7 @@ Template-Driven Forms rely on Angular directives within the HTML template, offer
 
 Singleton classes are classes that have only one instance across the application lifecycle. In Angular, services are singleton by default when provided in the root injector.
 
-### Multiple APIs simultaneously [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### Fork Join [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 Using forkJoin from RxJS, you can call multiple APIs and wait for all of them to complete.
 
 Example:
