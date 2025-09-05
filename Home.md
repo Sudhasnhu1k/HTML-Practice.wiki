@@ -86,13 +86,13 @@ Promises have a higher priority in the event loop queue compared to setTimeout c
 
 Sharing data between siblings can be done by using points 1 and 2. First share data between the child to parent using output decorator and EventEmitter. Once received data in the parent component share it with another child component using Input decorator. So siblings can talk to each other via parent components
 
-### 12. There are 5 different ways to implement data communication in angular 
-[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-Parent to child component using - @Input() decorator
-Child to the parent component using  - @Output() decorator
-Sharing data between sibling.  components using both @Input() & @Output() decorators
+### 12. There are 5 different ways to implement data communication in angular [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
-Sharing data using ViewChild() - decorator
+* Parent to child component using - @Input() decorator
+* Child to the parent component using  - @Output() decorator
+* Sharing data between sibling.  components using both @Input() & @Output() decorators
+
+* Sharing data using ViewChild() - decorator
 Sharing data between not related components using Shared Service
 
 ### 13. Subject in angular and type of it? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
