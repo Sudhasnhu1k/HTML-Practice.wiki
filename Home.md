@@ -106,22 +106,18 @@ CanActivateChild,
 CanLoad, CanDeactivate
 Resolve
 
-<html>
-<body>
-<!--StartFragment-->
-CanActivate | Check before navigating to a route.
--- | --
 
+CanActivate - Check before navigating to a route.
+CanActivateChild - Check before navigating to child routes.
+CanDeactivate - Prevent leaving a route (e.g., unsaved changes).
+CanLoad - Prevent loading lazy-loaded modules if user not authorized.
+Resolve - Fetch data before route is activated.
 
-<!--EndFragment-->
-</body>
-</html>
-
-
+###
 ### 15. **For in** and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 The main difference between them is in what they iterate over. The for...in statement iterates over the enumerable string properties of an object, while the for... of statement iterates over values that the iterable object defines to be iterated over
-
+###
 ### 16.** JSON and JSON Stringify** 
 JSON.parse() [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
@@ -134,7 +130,7 @@ console.log(userObj);
 JSON.stringify() takes a JavaScript object and transforms it into a JSON string
 
 
-
+###
 ### 17. Reactive Form and  template driven from [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Template-Driven Forms rely on Angular directives within the HTML template, offering simplicity for small-scale applications. On the other hand, Reactive Forms provide a programmatic approach, empowering developers with dynamic control over complex forms in Angular applications.
