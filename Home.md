@@ -72,8 +72,9 @@ Throttling is a technique used to limit the rate at which a function is called, 
 ### 9. **Slice vs Splice.** [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
-<img width="1094" height="750" alt="image" src="https://github.com/user-attachments/assets/634a2f56-6d6d-4b9a-8887-a9a51d92dd70" />
-<img width="1094" height="1030" alt="image" src="https://github.com/user-attachments/assets/3c219d49-73e2-42e6-90bc-081f05f0f431" />
+![1000126655](https://github.com/user-attachments/assets/10806310-7cc3-44db-82dc-4b50748125b1)
+![1000126655](https://github.com/user-attachments/assets/c7b42551-cf94-4a0b-b56f-a337d57fee56)
+
 
 
 
