@@ -72,13 +72,39 @@ const array = "ABCDEF";
 ![sortByName](https://github.com/user-attachments/assets/a79aaef7-4658-4877-afc3-7c036ff037b4)
 
 ### 8. Word Count [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
-![1000126708](https://github.com/user-attachments/assets/1c9f24e8-a2b9-489f-8305-b754d0087646)
 
+`const str = "hello world hello";
+
+const result = str.split(" ").reduce((acc, word) => {
+  acc[word] = (acc[word] || 0) + 1;
+  return acc;
+}, {});
+
+console.log(result);
+`
 
 
 ### 9. Nested array to normal array [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki/Home-2#wiki-pages-box)
 
-<img width="1550" height="718" alt="image" src="https://github.com/user-attachments/assets/db42c07b-dad3-4cc5-8889-4028bd1e014d" />
-<img width="1620" height="1050" alt="image" src="https://github.com/user-attachments/assets/bc9ed8c9-3ad3-4b46-834b-bb9be07343f2" />
+`const arr = [1, [[2, [3], 4], 5]];
+
+// Flatten all levels
+console.log(arr.flat(Infinity)); // [1, 2, 3, 4, 5]
+
+// Or flatten specific depth
+console.log(arr.flat(2)); // [1, 2, [3], 4, 5]
+console.log(arr.flat(1)); // [1, [2, [3], 4], 5]`
+
+What it does:
+Takes a nested array and uses [reduce()](vscode-file://vscode-app/c:/Users/imsud/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/code/electron-browser/workbench/workbench.html) to combine elements
+[acc](vscode-file://vscode-app/c:/Users/imsud/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/code/electron-browser/workbench/workbench.html) starts as empty [], [val](vscode-file://vscode-app/c:/Users/imsud/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/code/electron-browser/workbench/workbench.html) is each element
+[concat()](vscode-file://vscode-app/c:/Users/imsud/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/code/electron-browser/workbench/workbench.html) merges [val](vscode-file://vscode-app/c:/Users/imsud/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/code/electron-browser/workbench/workbench.html) into [acc](vscode-file://vscode-app/c:/Users/imsud/AppData/Local/Programs/Microsoft%20VS%20Code/07ff9d6178/resources/app/out/vs/code/electron-browser/workbench/workbench.html)
+Output: [1, [2, [3], 4], 5] (only outer brackets removed)
+Step-by-step:
+
+For complete deep flatten (all levels):
+`const deepFlat = (arr) => arr.reduce((acc, val) => 
+  acc.concat(Array.isArray(val) ? deepFlat(val) : val), []);
+console.log(deepFlat(arr)); // [1, 2, 3, 4, 5]`
 
 
