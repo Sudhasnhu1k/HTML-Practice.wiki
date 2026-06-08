@@ -73,7 +73,7 @@ Throttling is a technique used to limit the rate at which a function is called, 
 
 Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
 ![1000126655](https://github.com/user-attachments/assets/10806310-7cc3-44db-82dc-4b50748125b1)
-![1000126655](https://github.com/user-attachments/assets/c7b42551-cf94-4a0b-b56f-a337d57fee56)
+https://photos.app.goo.gl/GbdEvfF2N6Q8qNHN8
 
 
 
