@@ -219,6 +219,10 @@ console.log(userObj);
 
 JSON.stringify() takes a JavaScript object and transforms it into a JSON string
 
+### 20.Signal[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+# qq
+## qqq
+### qqqqqq
 
 ### 20. API Call one after another- RxJS Operators[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
