@@ -102,6 +102,26 @@ Largest Contentful Paint (LCP) is a Core Web Vital metric that measures the time
 
 Template-Driven Forms rely on Angular directives within the HTML template, offering simplicity for small-scale applications. On the other hand, Reactive Forms provide a programmatic approach, empowering developers with dynamic control over complex forms in Angular applications.
 
+Template-Driven Forms and Reactive Forms. Template-Driven Forms use ngModel and are suitable for simple forms with minimal validation. Reactive Forms are created programmatically using FormGroup, FormControl, and FormArray, offering better scalability, validation, testing, and dynamic form support. In most enterprise applications, I use Reactive Forms because they provide greater control and maintainability.
+
+* FormControl
+`Represents a single field.`
+`name = new FormControl('');`
+
+* FormGroup
+`Represents a group of controls.`
+`profileForm = new FormGroup({`
+  `firstName: new FormControl(''),`
+  `lastName: new FormControl('')`
+`});`
+
+* FormArray
+`Represents a dynamic collection of controls.`
+`skills = new FormArray([`
+  `new FormControl('')`
+`]);`
+
+
 ### 15. Singleton classes? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Singleton classes are classes that have only one instance across the application lifecycle. In Angular, services are singleton by default when provided in the root injector.
