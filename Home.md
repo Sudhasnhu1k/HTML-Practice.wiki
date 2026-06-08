@@ -57,15 +57,18 @@ Throttling is a technique used to limit the rate at which a function is called, 
 <img width="720" height="212" alt="image" src="https://github.com/user-attachments/assets/68613561-d6e2-4cd5-afe6-b4a737e10ecd" />
 <img width="876" height="1112" alt="image" src="https://github.com/user-attachments/assets/8b4f21b5-b114-4b95-81a9-b194e919113d" />
 
+### 7. Defer [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+Components like analytics charts and reports were large and not immediately required. We used Angular 17's @defer blocks to lazy-load these sections. This reduced the initial JavaScript bundle size and allowed critical content to render faster,
 
 
-### 7. forEach() Method:  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
+### 8. forEach() Method:  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 purpose: forEach() is used for iterating over each element of an array and performing a specified operation or side effect (such as printing or modifying the elements) for each item in the array.
 
 Return Value:forEach() does not return a new array. It returns undefined. It is primarily used for its side effects, like updating variables outside the loop or making changes to the array elements in place.
 
-### 8. map() Method:   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 9. map() Method:   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Purpose: map() is used for creating a new array by applying a function to each element in the original array. It transforms the elements of the array and returns a new array with the transformed values.
 
@@ -73,7 +76,7 @@ Return Value: map() returns a new array containing the results of applying the s
 
 map returns an array with the same length, filter as the name implies, it returns an array with less items than the original array. reduce returns a single value (or object) find returns the first items in an array that satisfies a condition.
 
-### 9. Guard in angular?  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 10. Guard in angular?  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Here are some types of Angular
 guards:
@@ -83,19 +86,23 @@ guards:
 * CanLoad - Prevent loading lazy-loaded modules if user not authorized.
 * Resolve - Fetch data before route is activated.
 
-### 9. Temporal zone[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 11. Temporal zone[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Temporal Dead Zone is the period of time during which the let and constant declarations cannot be accessed. Temporal Dead Zone starts when the code execution enters the block which contains the let or const declaration and continues until the declaration has executed.
 
-### 10. Local session and session storage in JavaScript?   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 12. Local session and session storage in JavaScript?   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Session Storage is similar to localStorage; the difference is that while data in localStorage doesn't expire, data in sessionStorage is cleared when the page session ends. Whenever a document is loaded in a particular tab in the browser, a unique page session gets created and assigned to that particular tab.
 
-### 11. Reactive Form and  template driven from [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 13.LCP  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
+Largest Contentful Paint (LCP) is a Core Web Vital metric that measures the time taken for the largest visible content element to render on the screen. It indicates how quickly users perceive the page as loaded. Lower LCP values improve user experience and SEO rankings.
+
+### 14. Reactive Form and  template driven from [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Template-Driven Forms rely on Angular directives within the HTML template, offering simplicity for small-scale applications. On the other hand, Reactive Forms provide a programmatic approach, empowering developers with dynamic control over complex forms in Angular applications.
 
-### 12. Singleton classes? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 15. Singleton classes? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Singleton classes are classes that have only one instance across the application lifecycle. In Angular, services are singleton by default when provided in the root injector.
 
@@ -121,22 +128,22 @@ Example:
   `}`
 `}`
 
-### 13. Slice vs Splice [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 16. Slice vs Splice [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
 ![1000126655](https://github.com/user-attachments/assets/10806310-7cc3-44db-82dc-4b50748125b1)
 <img width="400" height="940" alt="image" src="https://github.com/user-attachments/assets/fe507a76-a073-4e50-b8bd-f91a0b041a63" />
 
 
-### 14. Settimeout or promise will in javascript. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 17. Settimeout or promise will in javascript. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Promises have a higher priority in the event loop queue compared to setTimeout callbacks. In other words, if a promise and a setTimeout callback are both scheduled at the same time, the promise will always execute first.
 
-### 15. Sharing data between **sibling components**:   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 18. Sharing data between **sibling components**:   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Sharing data between siblings can be done by using points 1 and 2. First share data between the child to parent using output decorator and EventEmitter. Once received data in the parent component share it with another child component using Input decorator. So siblings can talk to each other via parent components
 
-### 16. Sharing Data [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 19. Sharing Data [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 * Parent to child component using - @Input() decorator
 1. Parent to Child Communication – @Input()
@@ -195,7 +202,7 @@ this.dataService.currentData.subscribe(data => {
 
 For communication between unrelated components, Angular services combined with RxJS Subjects or BehaviorSubjects are commonly used. The service acts as a centralized data-sharing mechanism.
 
-### 17. Subject in angular and type of it? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 20. Subject in angular and type of it? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 The Subjects are special observable which acts as both observer & observable. They allow us to emit new values to the observable stream using the next method. All the subscribers, who subscribe to the subject will receive the same instance of the subject & hence the same values
 
@@ -204,11 +211,11 @@ The Subjects are special observable which acts as both observer & observable. Th
 *  AsyncSubject Emits - latest values to subscribers on completion of the async task
 *  ReplaySubject - replays a specified number of last values to new subscribers
 
-### 18. **For in** and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 21. **For in** and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 The main difference between them is in what they iterate over. The for...in statement iterates over the enumerable string properties of an object, while the for... of statement iterates over values that the iterable object defines to be iterated over
 
-### 19.** JSON and JSON Stringify** 
+### 22.** JSON and JSON Stringify** 
 JSON.parse() [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 
@@ -219,7 +226,7 @@ console.log(userObj);
 
 JSON.stringify() takes a JavaScript object and transforms it into a JSON string
 
-# 20. Signal[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+# 23. Signal[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 In the Google Clover Project, I migrated traditional module-based components to Standalone Components and introduced Signals-based state management. Signals reduced unnecessary change detection cycles and improved UI responsiveness. Angular DevTools profiling showed approximately 20% fewer change detection cycles.
 
 * What are Signals?
@@ -242,7 +249,7 @@ Effect : Effect is used for side effects such as logging, local storage updates,
   console.log(count());
 });`
 
-### 20. API Call one after another- RxJS Operators[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 24. API Call one after another- RxJS Operators[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 
 switchMap:
