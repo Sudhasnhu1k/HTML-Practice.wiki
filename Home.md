@@ -136,7 +136,7 @@ Promises have a higher priority in the event loop queue compared to setTimeout c
 
 Sharing data between siblings can be done by using points 1 and 2. First share data between the child to parent using output decorator and EventEmitter. Once received data in the parent component share it with another child component using Input decorator. So siblings can talk to each other via parent components
 
-### 16. There are 5 different ways to implement data communication in angular [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 16. Sharing Data [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 * Parent to child component using - @Input() decorator
 1. Parent to Child Communication – @Input()
@@ -195,7 +195,7 @@ this.dataService.currentData.subscribe(data => {
 
 For communication between unrelated components, Angular services combined with RxJS Subjects or BehaviorSubjects are commonly used. The service acts as a centralized data-sharing mechanism.
 
-### 15. Subject in angular and type of it? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 17. Subject in angular and type of it? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 The Subjects are special observable which acts as both observer & observable. They allow us to emit new values to the observable stream using the next method. All the subscribers, who subscribe to the subject will receive the same instance of the subject & hence the same values
 
@@ -204,11 +204,11 @@ The Subjects are special observable which acts as both observer & observable. Th
 *  AsyncSubject Emits - latest values to subscribers on completion of the async task
 *  ReplaySubject - replays a specified number of last values to new subscribers
 
-### 16. **For in** and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 18. **For in** and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 The main difference between them is in what they iterate over. The for...in statement iterates over the enumerable string properties of an object, while the for... of statement iterates over values that the iterable object defines to be iterated over
 
-### 17.** JSON and JSON Stringify** 
+### 19.** JSON and JSON Stringify** 
 JSON.parse() [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 
@@ -220,7 +220,7 @@ console.log(userObj);
 JSON.stringify() takes a JavaScript object and transforms it into a JSON string
 
 
-### 19. API Call one after another- RxJS Operators[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 20. API Call one after another- RxJS Operators[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 
 switchMap:
