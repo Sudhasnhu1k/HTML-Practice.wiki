@@ -54,20 +54,8 @@ Debouncing is a technique used to ensure that a function is not called repeatedl
 
 
 Throttling is a technique used to limit the rate at which a function is called, typically by ensuring that it is called at most once per specified interval, regardless of how many times it is invoked.
-<img width="1420" height="212" alt="image" src="https://github.com/user-attachments/assets/68613561-d6e2-4cd5-afe6-b4a737e10ecd" />
-<img width="1576" height="1112" alt="image" src="https://github.com/user-attachments/assets/8b4f21b5-b114-4b95-81a9-b194e919113d" />
-
-
-
-
-
-
-
-
-
-
-
-
+<img width="720" height="212" alt="image" src="https://github.com/user-attachments/assets/68613561-d6e2-4cd5-afe6-b4a737e10ecd" />
+<img width="876" height="1112" alt="image" src="https://github.com/user-attachments/assets/8b4f21b5-b114-4b95-81a9-b194e919113d" />
 
 
 
