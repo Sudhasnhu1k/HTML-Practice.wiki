@@ -73,85 +73,29 @@ Return Value: map() returns a new array containing the results of applying the s
 
 map returns an array with the same length, filter as the name implies, it returns an array with less items than the original array. reduce returns a single value (or object) find returns the first items in an array that satisfies a condition.
 
-
-
-### 6. Temporal zone[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-
-Temporal Dead Zone is the period of time during which the let and constant declarations cannot be accessed. Temporal Dead Zone starts when the code execution enters the block which contains the let or const declaration and continues until the declaration has executed.
-
-### 7. Local session and session storage in JavaScript?   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-
-Session Storage is similar to localStorage; the difference is that while data in localStorage doesn't expire, data in sessionStorage is cleared when the page session ends. Whenever a document is loaded in a particular tab in the browser, a unique page session gets created and assigned to that particular tab.
-
-
-### 9. **Slice vs Splice.** [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-
-Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
-![1000126655](https://github.com/user-attachments/assets/10806310-7cc3-44db-82dc-4b50748125b1)
-<img width="400" height="940" alt="image" src="https://github.com/user-attachments/assets/fe507a76-a073-4e50-b8bd-f91a0b041a63" />
-
-
-
-
-### 10. Settimeout or promise will in javascript. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-
-Promises have a higher priority in the event loop queue compared to setTimeout callbacks. In other words, if a promise and a setTimeout callback are both scheduled at the same time, the promise will always execute first.
-
-### 11. Sharing data between **sibling components**:   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-
-Sharing data between siblings can be done by using points 1 and 2. First share data between the child to parent using output decorator and EventEmitter. Once received data in the parent component share it with another child component using Input decorator. So siblings can talk to each other via parent components
-
-### 12. There are 5 different ways to implement data communication in angular [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-
-* Parent to child component using - @Input() decorator
-* Child to the parent component using  - @Output() decorator
-* Sharing data between sibling.  components using both @Input() & @Output() decorators
-
-* Sharing data using ViewChild() - decorator
-Sharing data between not related components using Shared Service
-
-### 13. Subject in angular and type of it? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-
-The Subjects are special observable which acts as both observer & observable. They allow us to emit new values to the observable stream using the next method. All the subscribers, who subscribe to the subject will receive the same instance of the subject & hence the same values
-
-*  Subject - No initial value or replay available
-*  BehaviouralSubject - requires an initial value and emits current values to new subscribers
-*  AsyncSubject Emits - latest values to subscribers on completion of the async task
-*  ReplaySubject - replays a specified number of last values to new subscribers
-
-### 14. Guard in angular?  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 9. Guard in angular?  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Here are some types of Angular
 guards:
-
 * CanActivate - Check before navigating to a route.
 * CanActivateChild - Check before navigating to child routes.
 * CanDeactivate - Prevent leaving a route (e.g., unsaved changes).
 * CanLoad - Prevent loading lazy-loaded modules if user not authorized.
 * Resolve - Fetch data before route is activated.
 
-### 15. **For in** and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 9. Temporal zone[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
-The main difference between them is in what they iterate over. The for...in statement iterates over the enumerable string properties of an object, while the for... of statement iterates over values that the iterable object defines to be iterated over
+Temporal Dead Zone is the period of time during which the let and constant declarations cannot be accessed. Temporal Dead Zone starts when the code execution enters the block which contains the let or const declaration and continues until the declaration has executed.
 
-### 16.** JSON and JSON Stringify** 
-JSON.parse() [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 10. Local session and session storage in JavaScript?   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
+Session Storage is similar to localStorage; the difference is that while data in localStorage doesn't expire, data in sessionStorage is cleared when the page session ends. Whenever a document is loaded in a particular tab in the browser, a unique page session gets created and assigned to that particular tab.
 
-JSON.parse() takes a JSON string and transforms it into a JavaScript object.
-let userStr ='{"name":"Sammy","email","plan":"Pro"}';
-let userObj = JSON.parse(userStr);
-console.log(userObj);
-
-JSON.stringify() takes a JavaScript object and transforms it into a JSON string
-
-
-
-### 17. Reactive Form and  template driven from [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 11. Reactive Form and  template driven from [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Template-Driven Forms rely on Angular directives within the HTML template, offering simplicity for small-scale applications. On the other hand, Reactive Forms provide a programmatic approach, empowering developers with dynamic control over complex forms in Angular applications.
 
-### 18. Singleton classes? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 12. Singleton classes? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Singleton classes are classes that have only one instance across the application lifecycle. In Angular, services are singleton by default when provided in the root injector.
 
@@ -176,6 +120,105 @@ Example:
     `});`
   `}`
 `}`
+
+### 13. Slice vs Splice [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
+Slice is used to get a new array from the original array whereas the splice is used to add/remove items in the original array. The changes are not reflected in the original array in the case of slice and in the splice, the changes are reflected in the original array.
+![1000126655](https://github.com/user-attachments/assets/10806310-7cc3-44db-82dc-4b50748125b1)
+<img width="400" height="940" alt="image" src="https://github.com/user-attachments/assets/fe507a76-a073-4e50-b8bd-f91a0b041a63" />
+
+
+### 14. Settimeout or promise will in javascript. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
+Promises have a higher priority in the event loop queue compared to setTimeout callbacks. In other words, if a promise and a setTimeout callback are both scheduled at the same time, the promise will always execute first.
+
+### 15. Sharing data between **sibling components**:   [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
+Sharing data between siblings can be done by using points 1 and 2. First share data between the child to parent using output decorator and EventEmitter. Once received data in the parent component share it with another child component using Input decorator. So siblings can talk to each other via parent components
+
+### 16. There are 5 different ways to implement data communication in angular [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
+* Parent to child component using - @Input() decorator
+1. Parent to Child Communication – @Input()
+When a parent component needs to send data to a child component, we use the @Input() decorator.
+
+`Parent component passes data:
+<app-child [userName]="name"></app-child>
+Child component receives data:
+@Input() userName!: string;`
+
+@Input() is used to pass data from a parent component to a child component. It enables one-way data flow from parent to child.
+
+* Child to Parent Communication – @Output() and EventEmitter
+When a child component needs to send data or notify the parent about an event, we use @Output() along with EventEmitter.
+`Child Component:
+@Output() userSelected = new EventEmitter<string>();
+selectUser() {
+  this.userSelected.emit('Sudhanshu');
+}`
+
+`Parent Component:
+<app-child
+  (userSelected)="onUserSelected($event)">
+</app-child>`
+@Output() and EventEmitter are used to send data from a child component to its parent component. It follows an event-driven communication pattern.
+
+* Sharing data between sibling.  components using both @Input() & @Output() decorators
+
+* Sharing data using ViewChild() - decorator
+@ViewChild() is used when a parent component needs direct access to a child component's methods, properties, or DOM elements after the view is initialized.
+
+* Sharing data between not related components using Shared Service:
+When components are not related in the component hierarchy, a shared service is the preferred approach.
+
+Typically, RxJS Subject or BehaviorSubject is used.
+`Service:
+@Injectable({
+  providedIn: 'root'
+})
+export class DataService {
+  private dataSource = new BehaviorSubject<string>('');
+  currentData = this.dataSource.asObservable();
+
+  updateData(data: string) {
+    this.dataSource.next(data);
+  }
+}`
+
+`Component A:
+this.dataService.updateData('Hello');`
+
+`Component B:
+this.dataService.currentData.subscribe(data => {
+  console.log(data);
+});`
+
+For communication between unrelated components, Angular services combined with RxJS Subjects or BehaviorSubjects are commonly used. The service acts as a centralized data-sharing mechanism.
+
+### 15. Subject in angular and type of it? [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
+The Subjects are special observable which acts as both observer & observable. They allow us to emit new values to the observable stream using the next method. All the subscribers, who subscribe to the subject will receive the same instance of the subject & hence the same values
+
+*  Subject - No initial value or replay available
+*  BehaviouralSubject - requires an initial value and emits current values to new subscribers
+*  AsyncSubject Emits - latest values to subscribers on completion of the async task
+*  ReplaySubject - replays a specified number of last values to new subscribers
+
+### 16. **For in** and for of. [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
+The main difference between them is in what they iterate over. The for...in statement iterates over the enumerable string properties of an object, while the for... of statement iterates over values that the iterable object defines to be iterated over
+
+### 17.** JSON and JSON Stringify** 
+JSON.parse() [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+
+
+JSON.parse() takes a JSON string and transforms it into a JavaScript object.
+let userStr ='{"name":"Sammy","email","plan":"Pro"}';
+let userObj = JSON.parse(userStr);
+console.log(userObj);
+
+JSON.stringify() takes a JavaScript object and transforms it into a JSON string
+
 
 ### 19. API Call one after another- RxJS Operators[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
