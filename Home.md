@@ -219,10 +219,28 @@ console.log(userObj);
 
 JSON.stringify() takes a JavaScript object and transforms it into a JSON string
 
-### 20.Signal[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
-# qq
-## qqq
-### qqqqqq
+# 20. Signal[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+In the Google Clover Project, I migrated traditional module-based components to Standalone Components and introduced Signals-based state management. Signals reduced unnecessary change detection cycles and improved UI responsiveness. Angular DevTools profiling showed approximately 20% fewer change detection cycles.
+
+* What are Signals?
+Answer:
+Signals are Angular's reactive primitives introduced in Angular 16. They hold state and automatically notify consumers when the value changes. They provide fine-grained reactivity and reduce unnecessary change detection.
+
+* Why were Signals introduced when RxJS already exists?
+Answer:RxJS is excellent for asynchronous streams, but for simple component state it often requires extra boilerplate like subscriptions and BehaviorSubjects. Signals provide a simpler and more performant way to manage local state.
+
+* What are the types of Signals?
+Answer:
+Signal: RxJS is excellent for asynchronous streams, but for simple component state it often requires extra boilerplate like subscriptions and BehaviorSubjects. Signals provide a simpler and more performant way to manage local state.
+Computed : Computed signals derive values from other signals and automatically recalculate when dependencies change.
+Effect : Effect is used for side effects such as logging, local storage updates, analytics tracking, or API triggers whenever dependent signals change
+`count = signal(0);`
+
+`doubleCount = computed(() => count() * 2);`
+
+`effect(() => {
+  console.log(count());
+});`
 
 ### 20. API Call one after another- RxJS Operators[^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
