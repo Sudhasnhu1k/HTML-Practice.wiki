@@ -94,7 +94,7 @@ Temporal Dead Zone is the period of time during which the let and constant decla
 
 Session Storage is similar to localStorage; the difference is that while data in localStorage doesn't expire, data in sessionStorage is cleared when the page session ends. Whenever a document is loaded in a particular tab in the browser, a unique page session gets created and assigned to that particular tab.
 
-### 13.LCP  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
+### 13.LCP (Largest Contentful Paint )  [^](https://github.com/Sudhasnhu1k/HTML-Practice/wiki#wiki-pages-box)
 
 Largest Contentful Paint (LCP) is a Core Web Vital metric that measures the time taken for the largest visible content element to render on the screen. It indicates how quickly users perceive the page as loaded. Lower LCP values improve user experience and SEO rankings.
 
